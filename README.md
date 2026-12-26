@@ -4,12 +4,11 @@ __Building simple solutions for complicated problems.__
 
 I've been developing software for over 15 years, which is long enough to have witnessed several revolutions, a surprising number of which involved reinventing something that worked perfectly well before.
 
-Interested in backend development, infrastructure, performance, and understanding what's actually happening beneath the increasingly elaborate layers of abstraction.
-
 ## Reminder to self
 
-- The best depdency is sometimes no dependency at all.
-- Prefer simplicity over cleverness.
+- Prefer simplicity over complexity.
+- Terse code is not inherently beter code.
 - Readability is a feature, not a burden.
+- The best dependency is sometimes no dependency at all.
 - Avoid premature optimization.
 - Test your assumptions, not just your code.
